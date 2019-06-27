@@ -9,7 +9,7 @@
 * Under "Select test cases" section, click Add to select the test cases you want to export.
 
 <p align="center">
-<img src="https://user-images.githubusercontent.com/25784067/60253288-126cae80-98f6-11e9-8669-d47604d5e22a.png">
+<img src="https://user-images.githubusercontent.com/25784067/60259762-2ae2c600-9902-11e9-802d-576ab46250b0.png">
 </p>
 
 * On the shown dialog, select the test cases and then press OK.
@@ -29,7 +29,7 @@
 * Select the test object folder you want to import your test objects to in the "Choose test object import location" section.
 
 <p align="center">
-<img width="501" alt="Screen Shot 2019-06-27 at 5 04 19 PM" src="https://user-images.githubusercontent.com/25784067/60257434-a4c48080-98fd-11e9-996b-d0fa047fc2ba.png">
+<img width="501" alt="Screen Shot 2019-06-27 at 5 04 19 PM" src="https://user-images.githubusercontent.com/25784067/60259952-99c01f00-9902-11e9-99d6-fec394c6c72d.png">
 </p>
 
 * After all the above steps, press OK to start importing test cases and test objects.
