@@ -12,15 +12,15 @@
 <img src="https://user-images.githubusercontent.com/25784067/60259762-2ae2c600-9902-11e9-802d-576ab46250b0.png">
 </p>
 
-* On the shown dialog, select the test cases and then press OK.
+* On the shown dialog, select the desired test cases and then press OK.
 
 <p align="center">
 <img src="https://user-images.githubusercontent.com/25784067/60257308-6c24a700-98fd-11e9-90e1-d1bf30221e21.png">
 </p>
 
-* Repeat the above test to select the test objects you want to export.
-* Define the directory you want to export your test cases and test objects to in the "Export location" section.
-* After all the above steps, press OK to export your selected test cases and test objects. The exported file will have a .zip format.
+* Repeat the above steps to select the test objects you want to export.
+* Specify the directory you want to export your test cases and test objects to in the "Export location" section.
+* Once finished, press OK to export your selected test cases and test objects. The exported file will have a .zip format.
 
 **2. Import test cases and test objects:**
 * Click on the plugin icon on the toolbar and select "Import Test Cases and Test Objects."
@@ -32,5 +32,5 @@
 <img width="501" alt="Screen Shot 2019-06-27 at 5 04 19 PM" src="https://user-images.githubusercontent.com/25784067/60259952-99c01f00-9902-11e9-99d6-fec394c6c72d.png">
 </p>
 
-* After all the above steps, press OK to start importing test cases and test objects.
+* Once finished, press OK to start importing test cases and test objects.
 * Refresh the test explorer to see the imported test cases and test objects.
